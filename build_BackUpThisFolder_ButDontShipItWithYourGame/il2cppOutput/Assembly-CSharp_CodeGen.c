@@ -1,0 +1,102 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void AvatarSelectionManager_add_OnAvatarChanged_m00E16243851D93C576EE80384F058DE4B1AF7CD4 (void);
+extern void AvatarSelectionManager_remove_OnAvatarChanged_m32D5429D25061AC00290A6012E2A7A6ED7AA251C (void);
+extern void AvatarSelectionManager_Start_mE3230D81D3DEF830ECCEA91F25402C4BCFCAD469 (void);
+extern void AvatarSelectionManager_OnDestroy_m6D3720C01EE67A0C7837354A25AEED69D1173E4A (void);
+extern void AvatarSelectionManager_InitializeAvatars_mAB6048EAE4D91D9468C063D500FB509B3159A99E (void);
+extern void AvatarSelectionManager_PerformSwitchAvatar_m3E40DED6616575FDCAC50E6CF2DDD3EE8B596078 (void);
+extern void AvatarSelectionManager_NotifyAvatarChanged_m2BDCFB79833A458471017BCD3A072D19F6639E8A (void);
+extern void AvatarSelectionManager__ctor_mD0FEE6A4D461F5469F6AD5BF8BAFFE956EC6552A (void);
+extern void AvatarSelectionManager_U3CStartU3Eb__6_0_m466B66EC8ED7867CA653295AABD0D6B3A009AADD (void);
+extern void AvatarSelectionManager_U3COnDestroyU3Eb__7_0_m92CE9846CD4FDEEFE70908C120A5F7B10C0665A1 (void);
+extern void MapTransform_MapVRAvatar_m5B62251DAE9777B5FC6A2102EB5A506C13B0DFDC (void);
+extern void MapTransform__ctor_m81E5BE628557412B2166691A4A7AFB4451FC27D6 (void);
+extern void AvatarController_LateUpdate_m5F09482CFE436368109F0DCDF2F9D6121244B831 (void);
+extern void AvatarController__ctor_m68C14ECE7F9855E5C399DF6E2EAFE191385A24E0 (void);
+extern void AvatarNameDisplay_OnEnable_m4E34D25713E9EE0222020064EC3906C11055AD52 (void);
+extern void AvatarNameDisplay_OnDisable_mC091E29A299D3A0260F275137624728B1BDB7DC2 (void);
+extern void AvatarNameDisplay_UpdateAvatarNameText_mCEB758B48B116F5486FEF7BFB9FF1BDE937DB00A (void);
+extern void AvatarNameDisplay__ctor_mC5F6D9CB59442DBA62CE87DBD8DFF0E02CAD6CF3 (void);
+extern void Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6 (void);
+extern void Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
+static Il2CppMethodPointer s_methodPointers[22] = 
+{
+	AvatarSelectionManager_add_OnAvatarChanged_m00E16243851D93C576EE80384F058DE4B1AF7CD4,
+	AvatarSelectionManager_remove_OnAvatarChanged_m32D5429D25061AC00290A6012E2A7A6ED7AA251C,
+	AvatarSelectionManager_Start_mE3230D81D3DEF830ECCEA91F25402C4BCFCAD469,
+	AvatarSelectionManager_OnDestroy_m6D3720C01EE67A0C7837354A25AEED69D1173E4A,
+	AvatarSelectionManager_InitializeAvatars_mAB6048EAE4D91D9468C063D500FB509B3159A99E,
+	AvatarSelectionManager_PerformSwitchAvatar_m3E40DED6616575FDCAC50E6CF2DDD3EE8B596078,
+	AvatarSelectionManager_NotifyAvatarChanged_m2BDCFB79833A458471017BCD3A072D19F6639E8A,
+	AvatarSelectionManager__ctor_mD0FEE6A4D461F5469F6AD5BF8BAFFE956EC6552A,
+	AvatarSelectionManager_U3CStartU3Eb__6_0_m466B66EC8ED7867CA653295AABD0D6B3A009AADD,
+	AvatarSelectionManager_U3COnDestroyU3Eb__7_0_m92CE9846CD4FDEEFE70908C120A5F7B10C0665A1,
+	MapTransform_MapVRAvatar_m5B62251DAE9777B5FC6A2102EB5A506C13B0DFDC,
+	MapTransform__ctor_m81E5BE628557412B2166691A4A7AFB4451FC27D6,
+	AvatarController_LateUpdate_m5F09482CFE436368109F0DCDF2F9D6121244B831,
+	AvatarController__ctor_m68C14ECE7F9855E5C399DF6E2EAFE191385A24E0,
+	AvatarNameDisplay_OnEnable_m4E34D25713E9EE0222020064EC3906C11055AD52,
+	AvatarNameDisplay_OnDisable_mC091E29A299D3A0260F275137624728B1BDB7DC2,
+	AvatarNameDisplay_UpdateAvatarNameText_mCEB758B48B116F5486FEF7BFB9FF1BDE937DB00A,
+	AvatarNameDisplay__ctor_mC5F6D9CB59442DBA62CE87DBD8DFF0E02CAD6CF3,
+	Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6,
+	Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
+};
+static const int32_t s_InvokerIndices[22] = 
+{
+	13046,
+	13046,
+	17134,
+	17134,
+	17134,
+	17134,
+	17134,
+	17134,
+	13444,
+	13444,
+	17134,
+	17134,
+	17134,
+	17134,
+	17134,
+	17134,
+	13046,
+	17134,
+	17134,
+	17134,
+	29284,
+	17134,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
+const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
+{
+	"Assembly-CSharp.dll",
+	22,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
